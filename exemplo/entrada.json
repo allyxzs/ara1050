@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "type": "plastic",
+      "kg": 420,
+      "recycledKg": 310,
+      "landfillKg": 80
+    },
+    {
+      "type": "organic",
+      "kg": 900,
+      "recycledKg": 720,
+      "landfillKg": 120
+    },
+    {
+      "type": "glass",
+      "kg": 260,
+      "recycledKg": 210,
+      "landfillKg": 30
+    },
+    {
+      "type": "paper",
+      "kg": 380,
+      "recycledKg": 290,
+      "landfillKg": 60
+    },
+    {
+      "type": "metal",
+      "kg": 140,
+      "recycledKg": 120,
+      "landfillKg": 10
+    },
+    {
+      "type": "mixed",
+      "kg": 500,
+      "recycledKg": 90,
+      "landfillKg": 380
+    }
+  ]
+}
